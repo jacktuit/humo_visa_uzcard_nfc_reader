@@ -1,4 +1,4 @@
-# Flutter nfc reader
+# Flutter humo uzcard visa  nfc reader
 Nfc read for Humo,Visa,Uzcard,Uzum card,Avo card - Uzbekistan
 
 
